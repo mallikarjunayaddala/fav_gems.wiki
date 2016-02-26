@@ -1,0 +1,3 @@
+Welcome to the fav_gems wiki!
+## Don't delete records, instead use this.....
+paranoia[https://github.com/rubysherpas/paranoia]
